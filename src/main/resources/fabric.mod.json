@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "armourhudplus",
+  "version": "${version}",
+  "name": "ArmourHud+",
+  "description": "A standalone armor HUD with durability values and an in-game settings screen.",
+  "authors": ["ZypherVision"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.zyphervision.armourhudplus.ArmourHudPlusClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "${minecraft_version}",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
